@@ -1,0 +1,22 @@
+#scrollToBottomBtn {
+  position: absolute;
+  z-index: 9999;
+  border: none;
+  outline: none;
+  background-color: var(--gem-sys-color--primary);
+  color: var(--gem-sys-color--on-primary);
+  cursor: pointer;
+  padding: 15px;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  font-size: 20px;
+  display: none;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+  transform: translateX(-50%);
+  transition: background-color 0.3s, top 0.2s ease-out, left 0.2s ease-out, filter 0.2s ease-in-out;
+}
+
+#scrollToBottomBtn:hover {
+  filter: brightness(90%);
+}
